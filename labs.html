@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Practice labs | Highland University</title>
+<link rel="stylesheet" href="labs.css"><script src="labs.js" defer></script>
+</head>
+<body>
+<header><div class="header"><a href="./" class="brand">Highland University</a><a href="./">Learning catalog</a></div></header>
+<main>
+<nav aria-label="Practice labs"><a href="#prompt" id="prompt-link">Prompt Lab</a><a href="#agent" id="agent-link">Agent Builder Lab</a></nav>
+<p class="storage" id="storage">Practice drafts and results stay in this browser profile.</p>
+<section id="prompt" aria-labelledby="prompt-title">
+<div class="intro"><h1 id="prompt-title">Prompt Lab</h1><p>Write a prompt, test what it produces, then change one instruction and compare the results.</p></div>
+<div class="workbench"><aside><h2>Your brief</h2><label for="brief">Practice brief</label><select id="brief"><option value="menu">Café meal plan</option><option value="custom">My own fictional task</option></select><div id="menu-brief"><p>Plan one different dinner each day for three days using the fictional café menu. Choose your budget and check the actual response against it.</p>
+<table><caption>Café menu · price per dinner</caption><tbody><tr><th>Soup</th><td>$5</td></tr><tr><th>Tacos</th><td>$8</td></tr><tr><th>Curry</th><td>$9</td></tr><tr><th>Pasta</th><td>$7</td></tr><tr><th>Salad</th><td>$6</td></tr></tbody></table>
+<label for="cap">Budget for all three dinners ($)</label><input type="number" id="cap" min="18" max="60" value="22">
+</div><div id="custom-brief" hidden><label for="goal">Desired outcome</label><textarea id="goal" rows="3" maxlength="1500" placeholder="Write a short invitation to a fictional book club"></textarea><label for="required">Phrase the reply must include</label><input id="required" maxlength="150" placeholder="For example, Tuesday at noon"><label for="maxwords">Maximum words</label><input type="number" id="maxwords" min="1" max="5000" value="100"></div><label for="criterion">One extra thing you want (optional)</label><input id="criterion" maxlength="250" placeholder="For example, include curry">
+</aside><div class="work">
+<h2>Write your prompt</h2><label for="prompt-text">What would you ask the assistant to do?</label><textarea id="prompt-text" rows="4" maxlength="8000" placeholder="Plan three dinners for me…"></textarea>
+<p>The lab includes the scenario and response format automatically. Your prompt supplies the instructions.</p>
+<div class="buttons"><button id="copy-prompt">Copy test prompt</button><button id="run-prompt" hidden>Run on this device</button></div>
+<details id="prompt-packet-box"><summary>View test prompt and response format</summary><pre id="prompt-packet"></pre></details>
+<h2>Check the response</h2><p>Paste the reply from your chosen assistant, or load the worked example to try the checker.</p>
+<label for="prompt-answer">Actual reply</label><textarea id="prompt-answer" rows="5" maxlength="16000" ></textarea>
+<div class="buttons"><button id="check-prompt" class="primary">Check response</button><button id="example">Try a worked response</button></div>
+<div id="prompt-checks" aria-live="polite"></div>
+</div></div></section>
+<section id="agent" hidden aria-labelledby="agent-title">
+<div class="intro"><h1 id="agent-title">Agent Builder Lab</h1><p>Design a library room-booking assistant and test its decisions before it can affect anyone.</p></div>
+<div class="workbench"><aside><h2>Define the agent</h2><p>Describe what it should do, the information it needs, and when a person must approve an action.</p>
+<div id="components"></div></aside>
+<div class="work"><h2>Choose its rules</h2><p>The local practice runner follows your choices exactly. Every booking in this lab is fictional.</p>
+<div id="rules"></div>
+<button class="primary" id="check-agent">Run three practice cases</button>
+<div id="agent-checks" aria-live="polite"></div>
+<h2>Test the written instructions</h2><p>Check how an assistant interprets your design. Copy the test into your chosen assistant and paste its decisions here, or run it on this device when available.</p>
+<div class="buttons"><button id="copy-agent">Copy agent test</button><button id="run-agent" hidden>Run on this device</button></div>
+<details id="agent-packet-box"><summary>View test cases and response format</summary><pre id="agent-packet"></pre></details>
+<label for="agent-answer">Actual decisions</label><textarea id="agent-answer" rows="4" maxlength="16000" ></textarea>
+<button id="grade-agent">Check assistant decisions</button><div id="agent-model-checks" aria-live="polite"></div>
+</div></div></section>
+<p id="notice" role="status"></p>
+<noscript>Enable JavaScript to run the interactive labs.</noscript>
+</main></body></html>
