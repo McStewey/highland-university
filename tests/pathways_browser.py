@@ -20,7 +20,7 @@ with sync_playwright() as pw:
     first=page.locator('#catalog article').first;first.locator('.checks [data-done]').check();first.locator('.checks [data-save]').check()
     expect(page.locator('#path-status')).to_contain_text('1 of 9')
     page.reload();expect(page.locator('#track')).to_have_value('executive')
-    page.locator('#resume-path').click();expect(page.locator('#catalog article').nth(1)).to_be_focused()
+    page.get_by_role('button',name='Next unfinished lesson',exact=True).click();expect(page.locator('#catalog article').nth(1)).to_be_focused()
     target=page.locator('#catalog .checks a').nth(1);target.click();expect(page.locator('article:focus')).to_contain_text('Course link')
     shared=c.browser.new_context();p=shared.new_page();p.goto(page.url);expect(p.locator('article:focus')).to_be_visible();expect(p.locator('#donenum')).to_have_text('0');shared.close()
     page.locator('#custom-builder summary').click();page.locator('#subject-choices input').first.check();page.locator('#suggest-path').click()

@@ -89,10 +89,6 @@
   }
   function renderStatus(){
     const t=findTrack($("track").value);
-    const current=findTrack(active);
-    const resume=$("resume-path");
-    resume.hidden=!current;
-    if(current)resume.textContent=next(current)?"Continue learning":"Review completed pathway";
     $("path-status").replaceChildren();
     if(!t)return;
     const count=t.ids.filter(id=>completed.has(id)).length;
@@ -105,7 +101,6 @@
       const a=document.createElement("a");a.href="#path="+t.id;a.textContent="Pathway link";$("path-status").append(a);
     }
   }
-  $("resume-path").onclick=e=>{e.preventDefault();start(active);};
   $("track").addEventListener("change",()=>{
     const chosen=$("track").value;
     if(chosen)start(chosen);else {setRoute("#directory");render();}

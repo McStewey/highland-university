@@ -1,4 +1,0 @@
-.practice-entry{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px;margin:5px 0;padding:0;border:0;background:transparent;font:500 14px/1.4 system-ui,sans-serif}
-.practice-entry a{display:inline-flex;align-items:center;min-height:32px;color:#254564;text-decoration:underline;text-underline-offset:3px}
-.practice-entry [hidden]{display:none}
-@media(max-width:540px){.practice-entry{gap:0 12px;font-size:13px}.practice-entry:has(#resume-path:not([hidden])) .worked-link{display:none}}
