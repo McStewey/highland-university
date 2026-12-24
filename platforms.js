@@ -45,3 +45,201 @@ for(const r of pRows){
 // Keep existing entries categorized and searchable with relevant platforms only where their
 // descriptions already substantiate that association.
 for(const c of courses){if(c.id==="c26"||c.id==="c25"){c.platforms=["Claude Code"];}if(c.id==="c38")c.platforms=["ChatGPT"];}
+
+// Free career-learning resources verified directly with their publishers, Dec. 24, 2026.
+// Credential URLs are included only when the publisher confirms no-cost eligibility.
+const careerSubject="Professional Certificates & Career Skills";
+groups.push(careerSubject);
+courses.push(...[
+  {
+    "school": "Official provider training",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "id": "career-ibm-ai-fundamentals",
+    "publisher": "IBM SkillsBuild",
+    "code": "Artificial Intelligence Fundamentals",
+    "title": "Artificial Intelligence Fundamentals",
+    "platforms": [],
+    "format": "Free self-paced course",
+    "source": "https://skills.yourlearning.ibm.com/activity/PLAN-7913EE1DB030",
+    "description": "Study machine learning, neural networks, natural language processing, vision, chatbots, responsible AI and practical AI applications.",
+    "prereq": "All learners; free IBM SkillsBuild account",
+    "duration": "10+ hours (IBM)",
+    "access": "Free course and IBM digital credential after meeting learning requirements.",
+    "certificate": "https://www.skillsbuild.org/digital-credentials",
+    "certificateLabel": "Free IBM digital credential · requirements apply",
+    "resources": [
+      {
+        "label": "Official credential catalog and entry requirements",
+        "url": "https://www.skillsbuild.org/digital-credentials"
+      },
+      {
+        "label": "Free adult learning program",
+        "url": "https://skillsbuild.org/adult-learners"
+      }
+    ]
+  },
+  {
+    "school": "Official provider training",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "id": "career-hubspot-digital-marketing",
+    "publisher": "HubSpot Academy",
+    "code": "Digital Marketing Certification",
+    "title": "Digital Marketing Certification",
+    "platforms": [],
+    "format": "Free certification course",
+    "source": "https://academy.hubspot.com/courses/digital-marketing",
+    "description": "Build a digital marketing strategy encompassing inbound marketing, SEO, content, email, social media, advertising and performance measurement.",
+    "prereq": "Beginner; free HubSpot Academy account",
+    "duration": "3 hr 24 min · 10 lessons, 30 videos, 8 quizzes",
+    "access": "Free training and HubSpot certification upon completion of the applicable requirements.",
+    "certificate": "https://academy.hubspot.com/courses/digital-marketing",
+    "certificateLabel": "Free HubSpot certification · requirements apply",
+    "resources": [
+      {
+        "label": "Official curriculum and quizzes",
+        "url": "https://academy.hubspot.com/courses/digital-marketing"
+      },
+      {
+        "label": "Academy certification overview",
+        "url": "https://academy.hubspot.com/certification-overview"
+      }
+    ]
+  },
+  {
+    "school": "Official provider training",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "id": "career-linkedin-ms-azure-ai",
+    "publisher": "Microsoft & LinkedIn Learning",
+    "code": "Azure AI Essentials Professional Certificate",
+    "title": "Microsoft Azure AI Essentials Professional Certificate",
+    "platforms": [],
+    "format": "Free professional certificate learning path",
+    "source": "https://www.linkedin.com/learning/paths/microsoft-azure-ai-essentials-professional-certificate-by-microsoft-and-linkedin",
+    "description": "Explore Azure AI workloads, machine learning, language and vision services, generative AI and responsible AI. This specific path and its assessment are free; the wider LinkedIn Learning catalog is not uniformly free.",
+    "prereq": "LinkedIn account; no paid subscription required for this path",
+    "duration": "3 hr 23 min of course content + final assessment",
+    "access": "Free course and on-demand assessment. Not the same as a separate Microsoft role-based certification exam.",
+    "certificate": "https://learn.microsoft.com/en-us/credentials/support/microsoft-essentials-professional-certificate-frequently-asked-questions",
+    "certificateLabel": "Free Microsoft professional certificate · pass assessment",
+    "resources": [
+      {
+        "label": "Microsoft certificate process",
+        "url": "https://learn.microsoft.com/en-us/credentials/support/microsoft-essentials-professional-certificate-process-overview"
+      },
+      {
+        "label": "Official free access and assessment FAQ",
+        "url": "https://learn.microsoft.com/en-us/credentials/support/microsoft-essentials-professional-certificate-frequently-asked-questions"
+      }
+    ]
+  },
+  {
+    "school": "Official provider training",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "id": "career-semrush-seo-essentials",
+    "publisher": "Semrush Academy",
+    "code": "SEO Essentials",
+    "title": "SEO Essentials with Semrush",
+    "platforms": [],
+    "format": "Free video course",
+    "source": "https://academy.semrush.com/seo-fundamentals-course",
+    "description": "Learn keyword research, on-page, technical and off-page SEO, competition analysis and tracking visibility in AI search. Includes a worksheet and case study.",
+    "prereq": "No prior SEO experience; free academy account",
+    "duration": "18 video lessons · total runtime not published on current page",
+    "access": "Free online course; exact standalone certificate not verified after the Academy migration. Optional Semrush product access may cost extra.",
+    "resources": [
+      {
+        "label": "Course curriculum, worksheet and case study",
+        "url": "https://academy.semrush.com/seo-fundamentals-course"
+      },
+      {
+        "label": "Separate free AI Search OS certificate pathway",
+        "url": "https://academy.semrush.com/page/ai-search-courses"
+      }
+    ]
+  },
+  {
+    "school": "Official provider training",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 2,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "id": "career-semrush-ai-search-os",
+    "publisher": "Semrush Academy",
+    "code": "AI Search OS",
+    "title": "AI Search Operating System",
+    "platforms": [],
+    "format": "Free certification learning path",
+    "source": "https://academy.semrush.com/page/ai-search-courses",
+    "description": "Learn to assess how AI search systems find and represent a brand, improve discoverability and credibility, and develop a 90-day search strategy.",
+    "prereq": "SEO or digital marketing fundamentals recommended; free academy account",
+    "duration": "6 courses + certification exam · total runtime not published",
+    "access": "Free learning path and certification exam. Optional paid Semrush tools are not included.",
+    "certificate": "https://academy.semrush.com/exam-ai-search",
+    "certificateLabel": "Free Semrush certification exam · requirements apply",
+    "resources": [
+      {
+        "label": "Six-course learning path",
+        "url": "https://academy.semrush.com/page/ai-search-courses"
+      },
+      {
+        "label": "Final certification exam",
+        "url": "https://academy.semrush.com/exam-ai-search"
+      }
+    ]
+  },
+  {
+    "school": "Official provider training",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": "https://www.youtube.com/playlist?list=PLTZYG7bZ1u6pjtxBt4IQxPTYVH7J2dwOo",
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "id": "career-google-make-ai-work",
+    "publisher": "Grow with Google",
+    "code": "Make AI Work for You",
+    "title": "Make AI Work for You",
+    "platforms": [
+      "Google Gemini",
+      "NotebookLM"
+    ],
+    "format": "Free public video series",
+    "source": "https://grow.google/ai-for-small-businesses/",
+    "description": "Practical tutorials for small-business finance, marketing, operations, proposals and staffing using Google AI. A no-cost alternative to the paid Google AI Essentials certificate.",
+    "prereq": "None; optional Google AI tools for practice",
+    "duration": "Self-paced video series · total runtime not verified",
+    "access": "Free videos; no certificate promised. The separate Google AI Essentials certificate is not generally free.",
+    "resources": [
+      {
+        "label": "Official free training and video series",
+        "url": "https://grow.google/ai-for-small-businesses/"
+      },
+      {
+        "label": "Full free playlist",
+        "url": "https://www.youtube.com/playlist?list=PLTZYG7bZ1u6pjtxBt4IQxPTYVH7J2dwOo"
+      }
+    ]
+  }
+]);
