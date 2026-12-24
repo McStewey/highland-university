@@ -287,3 +287,506 @@ courses.push({
 });
 const cs50AiCredential=courses.find(c=>c.school==="Harvard"&&c.code==="CS50 AI");
 if(cs50AiCredential){cs50AiCredential.access="Free public course. Earn a free CS50 certificate with at least 70% on every project. A separate verified edX certificate may cost extra; no degree or academic credit implied.";cs50AiCredential.certificateLabel="Free CS50 certificate · at least 70% on every project";}
+
+// Verified provider learning resources from the December 24 career-training roundup.
+// Free course access and free credentials are independently distinguished.
+courses.push(...[
+  {
+    "id": "career-google-skills-genai",
+    "school": "Official provider training",
+    "publisher": "Google Skills",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Intro to GenAI",
+    "title": "Introduction to Generative AI",
+    "platforms": [],
+    "format": "Microlearning course",
+    "source": "https://www.skills.google/course_templates/536?locale=en",
+    "description": "Explore generative AI, its relationship to machine learning, and Google tools for creating AI applications.",
+    "prereq": "None",
+    "duration": "45 min",
+    "access": "Free course and completion badge; no paid lab or certification exam required.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.skills.google/course_templates/536?locale=en"
+      },
+      {
+        "label": "Google no-cost training announcement",
+        "url": "https://cloud.google.com/blog/topics/training-certifications/generative-ai-for-developers"
+      }
+    ],
+    "certificate": "https://www.skills.google/course_templates/536?locale=en",
+    "certificateLabel": "Free Google completion badge"
+  },
+  {
+    "id": "career-jpmorgan-investment-banking",
+    "school": "Official provider training",
+    "publisher": "JPMorganChase × Forage",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Investment Banking",
+    "title": "Investment Banking Job Simulation",
+    "platforms": [],
+    "format": "Virtual job simulation",
+    "source": "https://www.theforage.com/simulations/jpmorgan/investment-banking-hkyd",
+    "description": "Evaluate acquisition targets, conduct company research, and model a valuation.",
+    "prereq": "No prior investment banking experience required",
+    "duration": "3–4 hours",
+    "access": "Free simulation and certificate after completing tasks; extracurricular activity, not employment or internship.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.theforage.com/simulations/jpmorgan/investment-banking-hkyd"
+      }
+    ],
+    "certificate": "https://www.theforage.com/simulations/jpmorgan/investment-banking-hkyd",
+    "certificateLabel": "Free simulation completion certificate"
+  },
+  {
+    "id": "career-dlai-crewai-agents",
+    "school": "Official provider training",
+    "publisher": "DeepLearning.AI × crewAI",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Multi-agent AI",
+    "title": "Multi AI Agent Systems with crewAI",
+    "platforms": [],
+    "format": "Free course lessons & code examples",
+    "source": "https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai",
+    "description": "Learn to assign agent roles, memory, tools, tasks, and guardrails for multi-step business workflows.",
+    "prereq": "Basic coding and prompt engineering helpful",
+    "duration": "3 hr 6 min",
+    "access": "Free enrollment for learning videos and code examples. Graded assignment and accomplishment require PRO; no paid material listed.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai"
+      }
+    ]
+  },
+  {
+    "id": "career-deloitte-data-analytics",
+    "school": "Official provider training",
+    "publisher": "Deloitte Australia × Forage",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Data Analytics",
+    "title": "Data Analytics Job Simulation",
+    "platforms": [],
+    "format": "Virtual job simulation",
+    "source": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
+    "description": "Practice analyzing data and producing a dashboard in a realistic work scenario.",
+    "prereq": "None",
+    "duration": "1–2 hours",
+    "access": "Free simulation and certificate on completion; extracurricular activity, not employment or internship.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy"
+      }
+    ],
+    "certificate": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
+    "certificateLabel": "Free simulation completion certificate"
+  },
+  {
+    "id": "career-nvidia-agentic-ai",
+    "school": "Official provider training",
+    "publisher": "NVIDIA Deep Learning Institute",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Agentic AI",
+    "title": "Agentic AI Explained",
+    "platforms": [],
+    "format": "Self-paced video course",
+    "source": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-FX-39+V1",
+    "description": "Learn agent architectures, reasoning, action, feedback, and agentic workflow design.",
+    "prereq": "Basic programming and AI concepts helpful",
+    "duration": "1 hour",
+    "access": "Free video-only course; no assessment or certificate.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-FX-39+V1"
+      }
+    ]
+  },
+  {
+    "id": "career-aws-genai-project",
+    "school": "Official provider training",
+    "publisher": "AWS Skill Builder",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "GenAI Projects",
+    "title": "Planning a Generative AI Project",
+    "platforms": [],
+    "format": "Self-paced digital course",
+    "source": "https://skillbuilder.aws/learn/HU1FQRGDDZ/planning-a-generative-ai-project/SYR3SCPSHC",
+    "description": "Evaluate generative AI benefits, technical foundations, risks and project planning.",
+    "prereq": "Introduction to Generative AI – Art of the Possible recommended",
+    "duration": "1 hour",
+    "access": "Free digital course; a free credential is not confirmed. Additional AWS services or certification exams are separate.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://skillbuilder.aws/learn/HU1FQRGDDZ/planning-a-generative-ai-project/SYR3SCPSHC"
+      }
+    ]
+  },
+  {
+    "id": "career-meta-marketing",
+    "school": "Official provider training",
+    "publisher": "Meta Blueprint",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Digital Marketing",
+    "title": "Start Marketing with Meta Technologies",
+    "platforms": [],
+    "format": "Self-paced course",
+    "source": "https://certifications.facebookblueprint.com/student/collection/238354/path/206348",
+    "description": "Explore how Facebook, Instagram, Messenger and WhatsApp can support customer engagement and marketing goals.",
+    "prereq": "None",
+    "duration": "10 min",
+    "access": "Free learning; independently verified free credential not established. Meta Certified exams are separate.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://certifications.facebookblueprint.com/student/collection/238354/path/206348"
+      },
+      {
+        "label": "Meta Blueprint free catalog",
+        "url": "https://www.facebookblueprint.com/student/catalog?locale=en"
+      }
+    ]
+  },
+  {
+    "id": "career-simplilearn-genai",
+    "school": "Official provider training",
+    "publisher": "Simplilearn SkillUp",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "GenAI Fundamentals",
+    "title": "Introduction to Generative AI Fundamentals",
+    "platforms": [],
+    "format": "Self-paced video course",
+    "source": "https://www.simplilearn.com/introduction-to-generative-ai-fundamentals-skillup",
+    "description": "Study model fundamentals, transformers, prompting, and applications of generative AI.",
+    "prereq": "None",
+    "duration": "Approx. 5.5–6 hours",
+    "access": "Free self-paced lessons for 90 days and free completion certificate. Paid professional programs are separate.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.simplilearn.com/introduction-to-generative-ai-fundamentals-skillup"
+      }
+    ],
+    "certificate": "https://www.simplilearn.com/introduction-to-generative-ai-fundamentals-skillup",
+    "certificateLabel": "Free course completion certificate"
+  },
+  {
+    "id": "career-bcg-strategy-consulting",
+    "school": "Official provider training",
+    "publisher": "BCG × Forage",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Strategy Consulting",
+    "title": "Strategy Consulting Job Simulation",
+    "platforms": [],
+    "format": "Virtual job simulation",
+    "source": "https://www.theforage.com/simulations/bcg/strategy-consulting-jk76",
+    "description": "Practice client research, business analysis, and recommendations on a simulated consulting engagement.",
+    "prereq": "None",
+    "duration": "4–5 hours",
+    "access": "Free simulation and certificate after completion; extracurricular activity, not employment or internship.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.theforage.com/simulations/bcg/strategy-consulting-jk76"
+      }
+    ],
+    "certificate": "https://www.theforage.com/simulations/bcg/strategy-consulting-jk76",
+    "certificateLabel": "Free simulation completion certificate"
+  },
+  {
+    "id": "career-canva-graphic-design",
+    "school": "Official provider training",
+    "publisher": "Canva Design School",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Graphic Design",
+    "title": "Graphic Design Essentials",
+    "platforms": [],
+    "format": "Self-paced course",
+    "source": "https://www.canva.com/design-school/courses/graphic-design-essentials/",
+    "description": "Learn design principles, typography, visual composition, color, and mood boards.",
+    "prereq": "None",
+    "duration": "53 min · 10 lessons",
+    "access": "Free course and certification test with a free Canva account; certificate requires passing the 25-question assessment.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.canva.com/design-school/courses/graphic-design-essentials/"
+      }
+    ],
+    "certificate": "https://www.canva.com/design-school/courses/graphic-design-essentials/",
+    "certificateLabel": "Free Canva certificate · pass assessment"
+  },
+  {
+    "id": "career-fortinet-nse1",
+    "school": "Official provider training",
+    "publisher": "Fortinet Training Institute",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "NSE 1",
+    "title": "Cybersecurity and Cloud Fundamentals",
+    "platforms": [],
+    "format": "Self-paced course and online assessment",
+    "source": "https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals",
+    "description": "Learn cybersecurity concepts, networking, threats and cloud fundamentals.",
+    "prereq": "None",
+    "duration": "11 hours estimated",
+    "access": "Free online self-paced NSE 1 course and included exam; independent paid labs or other NSE exams are outside this entry.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals"
+      },
+      {
+        "label": "Free NSE courses policy",
+        "url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000524101-are-all-courses-available-online-"
+      }
+    ],
+    "certificate": "https://training.fortinet.com/local/staticpage/view.php?page=nse_1",
+    "certificateLabel": "NSE 1 certification · pass included exam (2 years)"
+  },
+  {
+    "id": "career-bofa-investment-banking",
+    "school": "Official provider training",
+    "publisher": "Bank of America × Forage",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Investment Banking",
+    "title": "Investment Banking Job Simulation",
+    "platforms": [],
+    "format": "Virtual job simulation",
+    "source": "https://www.theforage.com/simulations/bank-of-america/investment-banking-bwp7",
+    "description": "Practice company financial analysis and SWOT, deal evaluation, and banking tasks.",
+    "prereq": "Financial concepts helpful",
+    "duration": "4–5 hours",
+    "access": "Free simulation and certificate after completion; extracurricular activity, not employment or internship.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.theforage.com/simulations/bank-of-america/investment-banking-bwp7"
+      }
+    ],
+    "certificate": "https://www.theforage.com/simulations/bank-of-america/investment-banking-bwp7",
+    "certificateLabel": "Free simulation completion certificate"
+  },
+  {
+    "id": "career-databricks-genai",
+    "school": "Official provider training",
+    "publisher": "Databricks Academy",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "GenAI Fundamentals",
+    "title": "Generative AI Fundamentals",
+    "platforms": [],
+    "format": "Self-paced course and accreditation",
+    "source": "https://www.databricks.com/training/catalog/generative-ai-fundamentals-1765",
+    "description": "Evaluate business uses, model choices, and secure AI implementations on Databricks.",
+    "prereq": "Databricks Fundamentals course recommended by provider",
+    "duration": "2 hours + 20 min accreditation assessment",
+    "access": "Free on-demand training and free accreditation badge at 80% assessment score. Proctored Databricks certification exams are separate.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.databricks.com/training/catalog/generative-ai-fundamentals-1765"
+      },
+      {
+        "label": "Free training catalog and prerequisites",
+        "url": "https://www.databricks.com/learn/training/home"
+      }
+    ],
+    "certificate": "https://customer-academy.databricks.com/learn/course/external/view/elearning/1811/generative-ai-fundamentals-accreditation",
+    "certificateLabel": "Free Databricks accreditation badge · 80% pass"
+  },
+  {
+    "id": "career-hogan-cadwalader-law",
+    "school": "Official provider training",
+    "publisher": "Hogan Lovells Cadwalader × Forage",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Commercial Law",
+    "title": "Introduction to Law Job Simulation",
+    "platforms": [],
+    "format": "Virtual job simulation",
+    "source": "https://www.theforage.com/simulations/hogan-lovells-cadwalader/introduction-to-law-q5oo",
+    "description": "Practice legal research, document analysis and client communication across commercial law practice areas.",
+    "prereq": "None",
+    "duration": "2–3 hours",
+    "access": "Free simulation and certificate after completion; extracurricular activity, not employment, legal qualification or internship.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.theforage.com/simulations/hogan-lovells-cadwalader/introduction-to-law-q5oo"
+      }
+    ],
+    "certificate": "https://www.theforage.com/simulations/hogan-lovells-cadwalader/introduction-to-law-q5oo",
+    "certificateLabel": "Free simulation completion certificate"
+  },
+  {
+    "id": "career-freecodecamp-web-design",
+    "school": "Official provider training",
+    "publisher": "freeCodeCamp",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Web Development",
+    "title": "Web Design with HTML, CSS, and JavaScript",
+    "platforms": [],
+    "format": "Interactive course and certification exam",
+    "source": "https://www.freecodecamp.org/learn/html-css-javascript/",
+    "description": "Practice HTML, CSS, and JavaScript with hands-on labs, quizzes, and web development projects.",
+    "prereq": "Python fundamentals and algorithms recommended in current curriculum order",
+    "duration": "Self-paced · total duration not published",
+    "access": "Free curriculum and optional exam prep projects; free certification exam, limited to one attempt per 30 days across exams. Current replacement for archived Responsive Web Design.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.freecodecamp.org/learn/html-css-javascript/"
+      },
+      {
+        "label": "Dec 2026 curriculum and exam changes",
+        "url": "https://forum.freecodecamp.org/t/were-making-major-updates-to-freecodecamps-programming-curriculum-and-im-telling-the-forum-first/824347"
+      }
+    ],
+    "certificate": "https://www.freecodecamp.org/learn/html-css-javascript/",
+    "certificateLabel": "Free certification · pass exam"
+  },
+  {
+    "id": "career-pmi-kickoff",
+    "school": "Official provider training",
+    "publisher": "Project Management Institute",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "KICKOFF",
+    "title": "KICKOFF: Project Management Fundamentals",
+    "platforms": [],
+    "format": "Interactive self-paced course",
+    "source": "https://www.pmi.org/kickoff",
+    "description": "Plan and manage a project using agile or predictive methods, templates and practical guidance.",
+    "prereq": "None",
+    "duration": "Under 1 hour",
+    "access": "Free interactive course and a shareable completion badge; paid PMP/CAPM certifications are separate.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://www.pmi.org/kickoff"
+      },
+      {
+        "label": "Start course and templates",
+        "url": "https://kickoff.pmi.org/"
+      }
+    ],
+    "certificate": "https://www.pmi.org/kickoff",
+    "certificateLabel": "Free PMI completion badge"
+  },
+  {
+    "id": "career-atlassian-rovo-agents",
+    "school": "Official provider training",
+    "publisher": "Atlassian Learning",
+    "provider": true,
+    "year": "Verified Dec 24, 2026",
+    "level": 1,
+    "video": null,
+    "type": "video",
+    "subject": "Professional Certificates & Career Skills",
+    "code": "Rovo Agents",
+    "title": "Build Custom Solutions with Rovo Agents and Automations",
+    "platforms": [],
+    "format": "Self-paced learning path",
+    "source": "https://community.atlassian.com/learning/path/build-custom-solutions-with-rovo-agents-and-automations",
+    "description": "Use Rovo Studio to design custom AI agents and automation flows for repeatable teamwork.",
+    "prereq": "Familiarity with Rovo recommended",
+    "duration": "1 hr 10 min",
+    "access": "Free learning path; hands-on product features depend on app subscription. No verified free credential included.",
+    "resources": [
+      {
+        "label": "Official course or enrollment",
+        "url": "https://community.atlassian.com/learning/path/build-custom-solutions-with-rovo-agents-and-automations"
+      },
+      {
+        "label": "Work with Rovo agents and build your own",
+        "url": "https://community.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own"
+      },
+      {
+        "label": "Build automations in Rovo Studio",
+        "url": "https://community.atlassian.com/learning/course/build-automations-in-rovo-studio"
+      }
+    ]
+  }
+]);
