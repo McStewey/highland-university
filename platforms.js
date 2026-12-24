@@ -243,3 +243,47 @@ courses.push(...[
     ]
   }
 ]);
+
+// Second reel: avoid duplicate IBM/Harvard entries; current LinkedIn lessons are public.
+courses.push({
+  "id": "career-linkedin-generative-ai",
+  "school": "Official provider training",
+  "publisher": "Microsoft & LinkedIn Learning",
+  "provider": true,
+  "code": "Career Essentials in Generative AI",
+  "title": "Career Essentials in Generative AI by Microsoft and LinkedIn",
+  "platforms": [
+    "Microsoft Copilot"
+  ],
+  "level": 1,
+  "year": "Verified Dec 24, 2026",
+  "format": "Free public learning path",
+  "video": null,
+  "source": "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin",
+  "description": "A nontechnical introduction to generative AI for work, including AI literacy, prompt writing, Copilot productivity, responsible use and evaluating AI outputs.",
+  "prereq": "None; LinkedIn sign-in for completion tracking and badge",
+  "duration": "6 courses · 4 hours (provider, updated Nov 16, 2026)",
+  "access": "Public lesson access verified without a paid trial. LinkedIn shows a badge of completion and asks learners to sign in. No-cost badge issuance after the original 2025 offer is not independently confirmed; do not start a paid trial.",
+  "resources": [
+    {
+      "label": "Current six-course learning path",
+      "url": "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin"
+    },
+    {
+      "label": "Generative AI: From Prompts to Partnership",
+      "url": "https://www.linkedin.com/learning/generative-ai-from-prompts-to-partnership"
+    },
+    {
+      "label": "The GenAI Prompt Playbook",
+      "url": "https://www.linkedin.com/learning/the-genai-prompt-playbook-ready-made-prompts-to-boost-productivity"
+    },
+    {
+      "label": "Learning Microsoft 365 Copilot for Work",
+      "url": "https://www.linkedin.com/learning/learning-microsoft-365-copilot-for-work-49131005"
+    }
+  ],
+  "subject": "Professional Certificates & Career Skills",
+  "type": "video"
+});
+const cs50AiCredential=courses.find(c=>c.school==="Harvard"&&c.code==="CS50 AI");
+if(cs50AiCredential){cs50AiCredential.access="Free public course. Earn a free CS50 certificate with at least 70% on every project. A separate verified edX certificate may cost extra; no degree or academic credit implied.";cs50AiCredential.certificateLabel="Free CS50 certificate · at least 70% on every project";}
