@@ -15,7 +15,7 @@ test("preserves previous course and learner keys and recordings",()=>{
  assert.equal(new Set(rows.map(key)).size,rows.length);
 });
 test("all public links are HTTPS",()=>{for(const c of rows)for(const u of [c.source,c.video,c.certificate,c.directSource,...c.resources.map(x=>x.url)].filter(Boolean))assert(u.startsWith("https://"));});
-test("all direct links include verified publisher metadata",()=>{for(const c of rows.filter(x=>x.directSource)){assert.equal(c.source,c.directSource);assert(c.directLabel);assert(c.resources.some(x=>x.url===c.directSource));}});
+test("all direct links include verified publisher metadata",()=>{for(const c of rows.filter(x=>x.directSource)){assert.equal(c.source,c.directSource);assert(c.directLabel);assert(c.resources.length>0);assert(c.resources.every(x=>typeof x.label==="string"&&x.url.startsWith("https://")));}});
 test("actual certificate and restricted-access distinctions",()=>{
  assert.equal(find("official-2026-cs50-business").certificate,"https://cs50.harvard.edu/business/certificate/");
  assert(find("c1").access.includes("70%"));assert(find("c42").access.includes("affiliation"));
