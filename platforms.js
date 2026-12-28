@@ -790,3 +790,37 @@ courses.push(...[
     ]
   }
 ]);
+
+// Dated provider event — distinguish registration from issued coursework and credentials.
+courses.push({
+  "id": "provider-google-kaggle-ai-evaluation-2027-01",
+  "school": "Official provider training",
+  "publisher": "Google × Kaggle",
+  "provider": true,
+  "year": "Announced Dec 7, 2026 · Jan 25–29, 2027",
+  "level": 4,
+  "video": null,
+  "type": "video",
+  "subject": "AI Platforms & Practical Applications",
+  "code": "AI Agent Evaluation",
+  "title": "5-Day AI Evaluation Intensive",
+  "platforms": [],
+  "format": "Free scheduled online intensive",
+  "source": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google/overview/abstract",
+  "directSource": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google/overview/abstract",
+  "directLabel": "View official course and registration details",
+  "description": "Practice testing AI agents by defining expected behavior, building representative cases, selecting metrics, correcting failures and creating a repeatable benchmark. The labs use a supplied example agent and are model-neutral.",
+  "prereq": "Familiarity with AI agents, coding tools and basic statistics recommended; no formal prerequisites.",
+  "duration": "Jan 25–29, 2027 · about 10–15 hours of assignments plus 45–60 minutes of livestream per day",
+  "access": "Free dated event. Registration was offered as of Dec 28, 2026; no separate cutoff or free credential confirmed. Kaggle account and phone verification needed for course features. Recordings and a Learn Guide were announced, not yet published.",
+  "resources": [
+    {
+      "label": "Official course overview and FAQ",
+      "url": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google/overview/abstract"
+    },
+    {
+      "label": "Google’s official announcement",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    }
+  ]
+});
