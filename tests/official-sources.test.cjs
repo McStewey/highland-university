@@ -62,3 +62,14 @@ test("executive path prioritizes full free Business and preserves historical sha
  )(courses,courseKey,tracks.slice(),"#syllabus="+oldKeys.join(","));
  assert.deepEqual(resolved,{ids:["c40","c38"],seen:"shared"});
 });
+
+
+test("dated Google Kaggle intensive is free provider training, not a credential",()=>{
+ const c=find("provider-google-kaggle-ai-evaluation-2027-01");
+ assert(c.provider);assert.equal(c.school,"Official provider training");
+ assert.equal(c.level,4);assert(!c.video);assert(!c.certificate);
+ assert(c.year.includes("Jan 25–29, 2027"));assert(c.access.includes("no separate cutoff or free credential confirmed"));
+ assert(c.access.includes("not yet published"));assert.equal(c.source,c.directSource);
+ assert(c.resources.some(r=>r.url.startsWith("https://blog.google/")));
+ assert(read("index.html").includes('platforms.js?v=20261228-eval'));
+});
