@@ -9,7 +9,7 @@ const schools=Object.keys(names).filter(x=>x!==providers&&x!==industryCatalog), 
 const pick=(school,code)=>courses.find(c=>c.school===school&&c.code===code)?.id;
 const pickPlatform=(title)=>courses.find(c=>c.title===title)?.id;
 const tracks=[
-{id:"executive",name:"AI for Executives",audience:"Leadership and strategy",desc:"Start with AI literacy, responsible decision-making and business applications.",ids:["c0","c44","c4","c38","c39","c40","c46","c47",pick("UT Austin","CS109")]},
+{id:"executive",name:"AI for Executives",audience:"Leadership and strategy",desc:"Start with AI literacy, the full free CS50 Business course, responsible decision-making and practical applications.",ids:["c0","c44","official-2026-cs50-business","c4","official-mit-foundation-models","c39","c46","c47",pick("UT Austin","CS109")]},
 {id:"finance",name:"AI for Finance",audience:"Finance and investment professionals",desc:"Develop data literacy, statistics, predictive modeling and quantitative analysis.",ids:["c5",pick("Harvard","CS50SQL"),"c7","c8","c13","c11",pick("MIT","6.036"),pick("Georgia Tech","CS7646"),"c46"]},
 {id:"automation",name:"AI for Business Automation",audience:"Operations and productivity",desc:"Learn Python, AI fundamentals, data skills, language models and responsible workflow design.",ids:["c0","c5",pick("Harvard","CS50SQL"),"c1","c16","c21","c43","c26",pick("UC Berkeley","CS194/294-196 · Fall 2025")]},
 {id:"developer",name:"AI Developer",audience:"Application builders",desc:"Build programming, ML and modern deep-learning skills, then learn how to develop and evaluate applications.",ids:["c5","c6","c1","c11","c16","c15","c20","c21","c24","c26",pick("Stanford","CS329S")]},

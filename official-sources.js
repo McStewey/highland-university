@@ -148,11 +148,19 @@
     "description": "Understand technical decisions in business, from data and algorithms to AI, web systems, networking, privacy and security. Directed toward managers and decision-makers.",
     "prereq": "No programming background required",
     "duration": "9 weeks of material",
-    "access": "Free OpenCourseWare; a free CS50 completion certificate requires at least 70% on each assignment. Paid edX verification and academic credit are separate.",
+    "access": "Free OpenCourseWare. The free CS50 completion certificate requires at least 70% on every assignment. Current overall assignment deadline: June 30, 2027, 23:59 UTC (see Harvard's FAQ for updates). Paid edX verification and academic credit are separate.",
     "resources": [
       {
-        "label": "Nine weeks of lectures and assignments",
+        "label": "Nine weeks of lectures",
         "url": "https://cs50.harvard.edu/business/weeks/"
+      },
+      {
+        "label": "All nine assignments",
+        "url": "https://cs50.harvard.edu/business/assignments/"
+      },
+      {
+        "label": "Official FAQ, requirements and current overall deadline",
+        "url": "https://cs50.harvard.edu/business/faqs/"
       },
       {
         "label": "Free certificate requirements",
